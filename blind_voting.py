@@ -12,8 +12,8 @@ blind_voting.py — Протокол «слепой» подписи (алгор
   - VotingClient (клиент / устройство избирателя)
 
 Запуск:
-  python blind_voting.py        — запуск наглядного веб-интерфейса
-  python blind_voting.py --cli  — запуск интерактивного консольного режима
+  python3 blind_voting.py        — запуск наглядного веб-интерфейса
+  python3 blind_voting.py --cli  — запуск интерактивного консольного режима
 """
 
 import argparse
